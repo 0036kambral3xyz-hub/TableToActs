@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -I/other/Development/TableToActs/lib/SDL3/include -std=c++20 -fmodules-ts -fmodule-mapper=CMakeFiles/TableToActs.dir/src/Main.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/TableToActs.dir/src/Main.cpp.obj -c /other/Development/TableToActs/src/Main.cpp",
+  "file": "/other/Development/TableToActs/src/Main.cpp",
+  "output": "/other/Development/TableToActs/build/CMakeFiles/TableToActs.dir/src/Main.cpp.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodule-only -fmodules-ts -fmodule-mapper=CMakeFiles/@cmake_cxx_std@synth_0.dir/9e0105757a2f.bmi.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/@cmake_cxx_std@synth_0.dir/9e0105757a2f.bmi -c /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/std.cc",
+  "file": "/usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/std.cc",
+  "output": "/other/Development/TableToActs/build/CMakeFiles/@cmake_cxx_std@synth_0.dir/9e0105757a2f.bmi"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodule-only -fmodules-ts -fmodule-mapper=CMakeFiles/@cmake_cxx_std@synth_0.dir/c0349a161e0c.bmi.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/@cmake_cxx_std@synth_0.dir/c0349a161e0c.bmi -c /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/std.compat.cc",
+  "file": "/usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/std.compat.cc",
+  "output": "/other/Development/TableToActs/build/CMakeFiles/@cmake_cxx_std@synth_0.dir/c0349a161e0c.bmi"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-gcc -o lib/Papers/CMakeFiles/Papers.dir/lib/miniz/miniz.c.obj -c /other/Development/TableToActs/lib/Papers/lib/miniz/miniz.c",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/miniz/miniz.c",
+  "output": "/other/Development/TableToActs/build/lib/Papers/CMakeFiles/Papers.dir/lib/miniz/miniz.c.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/CMakeFiles/Papers.dir/src/Main.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/CMakeFiles/Papers.dir/src/Main.cppm.obj -c /other/Development/TableToActs/lib/Papers/src/Main.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/src/Main.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/CMakeFiles/Papers.dir/src/Main.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/CMakeFiles/Papers.dir/src/Document.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/CMakeFiles/Papers.dir/src/Document.cppm.obj -c /other/Development/TableToActs/lib/Papers/src/Document.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/src/Document.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/CMakeFiles/Papers.dir/src/Document.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/CMakeFiles/Papers.dir/src/Table.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/CMakeFiles/Papers.dir/src/Table.cppm.obj -c /other/Development/TableToActs/lib/Papers/src/Table.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/src/Table.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/CMakeFiles/Papers.dir/src/Table.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/CMakeFiles/Papers.dir/src/Date.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/CMakeFiles/Papers.dir/src/Date.cppm.obj -c /other/Development/TableToActs/lib/Papers/src/Date.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/src/Date.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/CMakeFiles/Papers.dir/src/Date.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Defines.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Defines.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/src/Defines.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/src/Defines.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Defines.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Tag.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Tag.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/src/Tag.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/src/Tag.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Tag.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Parsing.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Parsing.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/src/Parsing.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/src/Parsing.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Parsing.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Main.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Main.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/src/Main.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/src/Main.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/CMakeFiles/AXP.dir/src/Main.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Main.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Main.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Main.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Main.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Main.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Defines.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Defines.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Defines.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Defines.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Defines.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Traits.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Traits.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Traits.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Traits.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Traits.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Array.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Array.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Array.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Array.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Array.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/String.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/String.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/String.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/String.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/String.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Option.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Option.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Option.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Option.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Option.cppm.obj"
+},
+{
+  "directory": "/other/Development/TableToActs/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -std=c++20 -fmodules-ts -fmodule-mapper=lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Heap.cppm.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Heap.cppm.obj -c /other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Heap.cppm",
+  "file": "/other/Development/TableToActs/lib/Papers/lib/AXP/lib/ACTL/src/Heap.cppm",
+  "output": "/other/Development/TableToActs/build/lib/Papers/lib/AXP/lib/ACTL/CMakeFiles/ACTL.dir/src/Heap.cppm.obj"
+}
+]
