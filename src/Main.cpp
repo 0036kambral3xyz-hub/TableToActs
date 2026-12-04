@@ -454,7 +454,7 @@ bool ProcessRow(const Papers::Table::Row& row) noexcept {
 
             itemData.prodYear.Clear();
 
-            itemData.prodYear << date;
+            itemData.prodYear << date.getYear();
         }
 
         row[3]->IfString([&](const ACTL::String& string) {
